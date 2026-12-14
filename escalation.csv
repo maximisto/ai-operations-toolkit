@@ -1,0 +1,3 @@
+Trigger,Hold this action,Owner,Wait (min),Backup,Evidence to resume,Restart check
+Two job IDs,Post quote,Dispatch,30,Branch lead,Customer confirms ID,No prior quote
+Price changed,Send quote,Estimator,15,Sales lead,New price approved,Match version

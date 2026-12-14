@@ -1,0 +1,7 @@
+Check,What to prove,Result,Owner,Evidence ID,Next action
+Scope,Only approved fields can change,Pending,,,
+Replay,One quote after a timeout,Pending,,,
+Review,Changed price needs fresh approval,Pending,,,
+Escalation,Backup receives an expired task,Pending,,,
+Rollback,Owner can restore prior state,Pending,,,
+Monitoring,A failed run alerts the owner,Pending,,,

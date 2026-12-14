@@ -1,0 +1,3 @@
+Case ID,Human route,Agent route,Match?,Reviewer verdict,Review min,Correction
+Q-01,Hold,Ready,,Hold,4,Require PO
+Q-02,Draft,Draft,,Draft,2,None
